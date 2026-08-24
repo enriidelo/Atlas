@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>Atlas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,7 +21,8 @@
     --radius:22px;
   }
   *{box-sizing:border-box;}
-  html{-webkit-tap-highlight-color:transparent;}
+  html{-webkit-tap-highlight-color:transparent; touch-action: manipulation;}
+  body{ touch-action: manipulation; }
 
   body{
     margin:0;
@@ -321,7 +322,7 @@
     border:1.5px solid var(--card-border);
     border-radius:11px;
     font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
+    font-size:16px;
     background: rgba(255,255,255,0.03);
     color:var(--ink);
   }
